@@ -1,18 +1,50 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenny Concepts</title>
 <style>
-body { font-family: Arial; text-align: center; background: #fff5f0; padding: 50px; }
-h1 { color: #ff5a00; font-size: 50px; }
-p { font-size: 20px; }
-button { background: #ff5a00; color: white; border: none; padding: 15px 30px; font-size: 18px; border-radius: 10px; }
+body { margin:0; font-family: Arial; background:#fff8f5; text-align:center; }
+.top { background:#ff5a00; color:white; padding:40px 20px; }
+.top h1 { font-size:42px; margin:0; }
+.top p { font-size:18px; }
+.btn { background:white; color:#ff5a00; padding:14px 28px; border-radius:30px; display:inline-block; margin-top:15px; font-weight:bold; text-decoration:none; }
+h2 { margin-top:35px; }
+.cards { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; padding:20px; }
+.card { background:white; width:160px; border-radius:15px; padding:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+.card img { width:100%; border-radius:10px; }
+.card b { display:block; margin-top:10px; }
+.price { color:#ff5a00; font-weight:bold; margin:5px 0; }
+.order { background:#25D366; color:white; padding:10px; border-radius:20px; display:block; text-decoration:none; font-size:14px; }
+.footer { padding:20px; color:#888; }
 </style>
 </head>
 <body>
-<h1>Wenny Concepts</h1>
-<p>Welcome to my first website!</p>
-<p>I built this with GitHub.</p>
-<button>Shop With Me</button>
+<div class="top">
+<h1>✨ Wenny Concepts ✨</h1>
+<p>Fine clothes, fine vibes. Shop with confidence.</p>
+<a class="btn" href="#">Shop Now ↓</a>
+</div>
+
+<h2>🔥 Hot Picks</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400">
+<b>Classic Tee</b><div class="price">₦12,000</div>
+<a class="order" href="#">Order on WhatsApp</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400">
+<b>Trendy Jacket</b><div class="price">₦28,000</div>
+<a class="order" href="#">Order on WhatsApp</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400">
+<b>Fresh Sneakers</b><div class="price">₦35,000</div>
+<a class="order" href="#">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="footer">Made with love by Wenny Concepts • Lagos, Nigeria</div>
 </body>
-</html>]
+</html>
